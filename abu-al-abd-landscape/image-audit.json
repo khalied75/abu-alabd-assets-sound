@@ -1,0 +1,1718 @@
+[
+  {
+    "path": "Assets/Background/foreground_counter.png",
+    "width": 1774,
+    "height": 887,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Background/lantern.png",
+    "width": 1448,
+    "height": 1086,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Background/potted_plant_v2.png",
+    "width": 1312,
+    "height": 1199,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Background/restaurant_back_wall.png",
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": false,
+    "cornerAlpha": [
+      255,
+      255,
+      255,
+      255
+    ]
+  },
+  {
+    "path": "Assets/Background/serving_counter.png",
+    "width": 2172,
+    "height": 724,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Background/street_view.png",
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": false,
+    "cornerAlpha": [
+      255,
+      255,
+      255,
+      255
+    ]
+  },
+  {
+    "path": "Assets/Background/wall_shelf.png",
+    "width": 1774,
+    "height": 887,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/AbuAlAbd/angry.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/AbuAlAbd/celebrating.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/AbuAlAbd/happy.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/AbuAlAbd/holding_coffee.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/AbuAlAbd/idle.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/AbuAlAbd/preparing_shawarma.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/AbuAlAbd/serving_food.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/AbuAlAbd/surprised.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/AbuAlAbd/taking_order.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/AbuAlAbd/tired.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/delivery_rider/angry.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/delivery_rider/eating.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/delivery_rider/happy.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/delivery_rider/impatient.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/delivery_rider/leaving.png",
+    "width": 1182,
+    "height": 1330,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/delivery_rider/waiting.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/elderly/angry.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/elderly/eating.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/elderly/happy.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/elderly/impatient.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/elderly/leaving.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/elderly/waiting.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/hijab_woman/angry.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/hijab_woman/eating.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/hijab_woman/happy.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/hijab_woman/impatient.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/hijab_woman/leaving.png",
+    "width": 1139,
+    "height": 1381,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/hijab_woman/waiting.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/impatient_customer/angry.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/impatient_customer/eating.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/impatient_customer/happy.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/impatient_customer/impatient.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/impatient_customer/leaving.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/impatient_customer/waiting.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/middle_aged_man/angry.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/middle_aged_man/eating.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/middle_aged_man/happy.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/middle_aged_man/impatient.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/middle_aged_man/leaving.png",
+    "width": 1182,
+    "height": 1330,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/middle_aged_man/waiting.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/office_worker/angry.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/office_worker/eating.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/office_worker/happy.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/office_worker/impatient.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/office_worker/leaving.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/office_worker/waiting.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/student/angry.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/student/eating.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/student/happy.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/student/impatient.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/student/leaving.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/student/waiting.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/young_man/angry.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/young_man/eating.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/young_man/happy.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/young_man/impatient.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/young_man/leaving.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Characters/Customers/young_man/waiting.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Effects/coin_reward.png",
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Effects/steam.png",
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Effects/success_sparkle.png",
+    "width": 1281,
+    "height": 1228,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Food/Drinks/coffee_tray.png",
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Food/Drinks/dallah.png",
+    "width": 1312,
+    "height": 1199,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Food/Drinks/finjan.png",
+    "width": 1312,
+    "height": 1199,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Food/Drinks/mint_tea.png",
+    "width": 1312,
+    "height": 1199,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Food/Drinks/soft_drink.png",
+    "width": 1199,
+    "height": 1312,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Food/Drinks/sugar_bowl_v2.png",
+    "width": 1312,
+    "height": 1199,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Food/Drinks/tea_glass.png",
+    "width": 1312,
+    "height": 1199,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Food/Drinks/turkish_coffee.png",
+    "width": 1312,
+    "height": 1199,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Food/Drinks/water_bottle.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Food/Falafel/falafel.png",
+    "width": 1448,
+    "height": 1086,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Food/Falafel/sandwich.png",
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Food/Shawarma/arabic_bread.png",
+    "width": 1448,
+    "height": 1086,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Food/Shawarma/beef_shawarma_meat.png",
+    "width": 1536,
+    "height": 1024,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Food/Shawarma/chicken_shawarma_meat.png",
+    "width": 1536,
+    "height": 1024,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Food/Shawarma/combo.png",
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Food/Shawarma/plate.png",
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Food/Shawarma/rotisserie.png",
+    "width": 1199,
+    "height": 1312,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Food/Shawarma/sandwich_large.png",
+    "width": 2172,
+    "height": 724,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Food/Shawarma/sandwich_small.png",
+    "width": 1536,
+    "height": 1024,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Food/Shawarma/sandwich.png",
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Food/Shawarma/serving_tray.png",
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Food/Shawarma/shawarma_knife.png",
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Food/Shawarma/takeaway_bag.png",
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Food/Shawarma/with_fries.png",
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Food/Shawarma/wrapped_sandwich.png",
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Icons/coffee.png",
+    "width": 1312,
+    "height": 1199,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Icons/coin.png",
+    "width": 1312,
+    "height": 1199,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Icons/drink.png",
+    "width": 1312,
+    "height": 1199,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Icons/falafel.png",
+    "width": 1312,
+    "height": 1199,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Icons/shawarma.png",
+    "width": 1536,
+    "height": 1024,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Icons/star.png",
+    "width": 1312,
+    "height": 1199,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "path": "Assets/Ingredients/arabic_bread.png",
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Ingredients/beef_meat.png",
+    "width": 1536,
+    "height": 1024,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Ingredients/chicken_meat.png",
+    "width": 1470,
+    "height": 1070,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Ingredients/chili_sauce.png",
+    "width": 1310,
+    "height": 1200,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Ingredients/fries.png",
+    "width": 1536,
+    "height": 1024,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Ingredients/garlic_sauce.png",
+    "width": 1305,
+    "height": 1206,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Ingredients/hummus.png",
+    "width": 1448,
+    "height": 1086,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Ingredients/lettuce.png",
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Ingredients/onion.png",
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Ingredients/parsley.png",
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Ingredients/pickles.png",
+    "width": 1448,
+    "height": 1086,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Ingredients/tahini.png",
+    "width": 1262,
+    "height": 1246,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Ingredients/tomatoes.png",
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Kitchen/chili_bottle.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Kitchen/coffee_station.png",
+    "width": 1536,
+    "height": 1024,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Kitchen/cutting_board.png",
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Kitchen/ingredient_container.png",
+    "width": 1536,
+    "height": 1024,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Kitchen/kitchen_knife.png",
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Kitchen/sauce_bottle.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/Kitchen/tea_kettle.png",
+    "width": 1312,
+    "height": 1199,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/UI/Buttons/coffee.png",
+    "width": 1312,
+    "height": 1199,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/UI/Buttons/falafel.png",
+    "width": 1312,
+    "height": 1199,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/UI/Buttons/fries.png",
+    "width": 1312,
+    "height": 1199,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/UI/Buttons/ingredient.png",
+    "width": 1254,
+    "height": 1254,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/UI/Buttons/prepare.png",
+    "width": 1774,
+    "height": 887,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/UI/Buttons/serve.png",
+    "width": 2172,
+    "height": 724,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/UI/Buttons/shawarma.png",
+    "width": 1254,
+    "height": 1254,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/UI/Buttons/shop.png",
+    "width": 1774,
+    "height": 887,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/UI/Buttons/upgrade.png",
+    "width": 1774,
+    "height": 887,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/UI/Dynamic/fill_green_texture.png",
+    "width": 2172,
+    "height": 724,
+    "hasAlpha": false,
+    "cornerAlpha": [
+      255,
+      255,
+      255,
+      255
+    ]
+  },
+  {
+    "path": "Assets/UI/HUD/add_coins_v2.png",
+    "width": 1312,
+    "height": 1199,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/UI/HUD/coin_counter.png",
+    "width": 2172,
+    "height": 724,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/UI/HUD/customer_counter.png",
+    "width": 1774,
+    "height": 887,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/UI/HUD/pause.png",
+    "width": 1312,
+    "height": 1199,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/UI/HUD/star_rating.png",
+    "width": 1774,
+    "height": 887,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/UI/HUD/time_progress_bar.png",
+    "width": 2172,
+    "height": 724,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/UI/HUD/timer_panel.png",
+    "width": 1774,
+    "height": 887,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/UI/Orders/bubble.png",
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/UI/Orders/completed.png",
+    "width": 1774,
+    "height": 887,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/UI/Orders/patience_bar.png",
+    "width": 1024,
+    "height": 1536,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/UI/Orders/progress_bar.png",
+    "width": 2172,
+    "height": 724,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/UI/Orders/urgent.png",
+    "width": 1774,
+    "height": 887,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/UI/Shop/price_tag.png",
+    "width": 1536,
+    "height": 1024,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "Assets/UI/Shop/upgrade_card.png",
+    "width": 1086,
+    "height": 1448,
+    "hasAlpha": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+]

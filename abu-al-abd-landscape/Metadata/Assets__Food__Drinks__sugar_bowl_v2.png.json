@@ -1,0 +1,9 @@
+{
+  "path": "Assets/Food/Drinks/sugar_bowl_v2.png",
+  "description": "Remove ALL background residue from this illustrated sugar bowl. Preserve bowl, lid, cubes, spoon precisely. Everything outside crisp object silhouette must be fully transparent zero alpha. No glow, halo, shadow or grey backdrop.",
+  "prompt": "Remove ALL background residue from this illustrated sugar bowl. Preserve bowl, lid, cubes, spoon precisely. Everything outside crisp object silhouette must be fully transparent zero alpha. No glow, halo, shadow or grey backdrop.",
+  "status": "generated",
+  "source": "C:\\Users\\khkh7\\.codex\\generated_images\\01a22c4c-1605-7531-9d9a-d182ea735086\\exec-ecb4d718-83c7-42a0-8a1f-58f5ff43b4d8.png",
+  "transparent": true,
+  "ref": "revision"
+}

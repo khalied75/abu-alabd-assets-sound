@@ -1,0 +1,9 @@
+{
+  "path": "Assets/Food/Shawarma/shawarma_knife.png",
+  "description": "One long slim shawarma slicing knife with dark wooden handle, whole tool visible, diagonal.",
+  "transparent": true,
+  "ref": "scene",
+  "status": "generated",
+  "source": "C:\\Users\\khkh7\\.codex\\generated_images\\01a22c4c-1605-7531-9d9a-d182ea735086\\exec-81e6bf82-3678-4143-83e5-f1aafd7c6260.png",
+  "prompt": "Production asset for Abu Al-Abd: Café & Shawarma, a landscape 16:9 Jordanian shawarma counter management game. Match the supplied reference GAME REGION ONLY, never its black phone margins or system UI. Hand-painted 2D cartoon mobile game art, strong clean espresso outlines, charming exaggerated proportions, warm cream, golden meat brown, burgundy, deep olive, muted turquoise tiles, upper-left warm lighting, subtle painted shading with restrained texture. Straight-on counter perspective, slightly visible top surfaces on food and props. Consistent professional indie art, not 3D, not glossy, not photorealistic. No text, no labels, no watermark. REFERENCE IMAGE IS FOR VISUAL STYLE AND IDENTITY ONLY. Create the following SINGLE SEPARATE ASSET, not a game screenshot, not a contact sheet: One long slim shawarma slicing knife with dark wooden handle, whole tool visible, diagonal. Genuine transparent alpha background, no colored backdrop, no checkerboard painted into image, no ground plane, no drop shadow outside the asset. Center entire asset with 8 percent transparent padding, no cropping, one object or character only."
+}

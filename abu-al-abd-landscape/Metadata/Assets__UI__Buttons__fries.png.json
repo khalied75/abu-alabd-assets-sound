@@ -1,0 +1,9 @@
+{
+  "path": "Assets/UI/Buttons/fries.png",
+  "description": "One isolated game UI component. Warm brown outline, cream face, restrained gold edge, subtle small shadow, clean consistent mobile UI. Keep all text areas completely blank. No random letters or numbers. Square rounded selection button with a golden fries icon.",
+  "transparent": true,
+  "ref": "scene",
+  "status": "generated",
+  "source": "C:\\Users\\khkh7\\.codex\\generated_images\\01a22c4c-1605-7531-9d9a-d182ea735086\\exec-a0345334-08ea-4a36-9777-e30a4a811823.png",
+  "prompt": "Production asset for Abu Al-Abd: Café & Shawarma, a landscape 16:9 Jordanian shawarma counter management game. Match the supplied reference GAME REGION ONLY, never its black phone margins or system UI. Hand-painted 2D cartoon mobile game art, strong clean espresso outlines, charming exaggerated proportions, warm cream, golden meat brown, burgundy, deep olive, muted turquoise tiles, upper-left warm lighting, subtle painted shading with restrained texture. Straight-on counter perspective, slightly visible top surfaces on food and props. Consistent professional indie art, not 3D, not glossy, not photorealistic. No text, no labels, no watermark. REFERENCE IMAGE IS FOR VISUAL STYLE AND IDENTITY ONLY. Create the following SINGLE SEPARATE ASSET, not a game screenshot, not a contact sheet: One isolated game UI component. Warm brown outline, cream face, restrained gold edge, subtle small shadow, clean consistent mobile UI. Keep all text areas completely blank. No random letters or numbers. Square rounded selection button with a golden fries icon. Genuine transparent alpha background, no colored backdrop, no checkerboard painted into image, no ground plane, no drop shadow outside the asset. Center entire asset with 8 percent transparent padding, no cropping, one object or character only."
+}

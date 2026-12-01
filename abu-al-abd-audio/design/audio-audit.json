@@ -1,0 +1,1098 @@
+[
+  {
+    "id": "ui_click",
+    "peakDbFS": -6.02,
+    "rmsDbFS": -28.27,
+    "duration": 0.1,
+    "loopSeamDelta": null,
+    "sha256": "060aa6a2fa9f12dd854dab8297fdb5b7c2f66ac3cc9eb3fe2cae1d0c36bfe112"
+  },
+  {
+    "id": "ui_press",
+    "peakDbFS": -14.58,
+    "rmsDbFS": -24.0,
+    "duration": 0.01,
+    "loopSeamDelta": null,
+    "sha256": "8fbe264ea35b2b8981a2ba1aa6653fc2a0fc8aa5d0ad4fe2349fafad3cc30143"
+  },
+  {
+    "id": "ui_release",
+    "peakDbFS": -13.73,
+    "rmsDbFS": -24.0,
+    "duration": 0.01,
+    "loopSeamDelta": null,
+    "sha256": "a079a0022e5dab9aeb54ef8347a7f18915784acffdf42ada39d92a70cd2a8715"
+  },
+  {
+    "id": "menu_open",
+    "peakDbFS": -13.77,
+    "rmsDbFS": -24.0,
+    "duration": 0.1478,
+    "loopSeamDelta": null,
+    "sha256": "1be6ac92394e14767565bb4b1d8c6eba6bdf278d867a477ae6ea92e9fa073d39"
+  },
+  {
+    "id": "menu_close",
+    "peakDbFS": -13.23,
+    "rmsDbFS": -24.0,
+    "duration": 0.1478,
+    "loopSeamDelta": null,
+    "sha256": "4df99afc67579135843259e0209a9c82d0d4a3a2c7826756f96b659225866b44"
+  },
+  {
+    "id": "tab_switch",
+    "peakDbFS": -6.02,
+    "rmsDbFS": -27.65,
+    "duration": 0.1644,
+    "loopSeamDelta": null,
+    "sha256": "145201cadd5ab81ccb4dab4b610e52f69eda08cd43421d904db3feaae6b94b06"
+  },
+  {
+    "id": "ingredient_select",
+    "peakDbFS": -7.85,
+    "rmsDbFS": -24.0,
+    "duration": 0.0433,
+    "loopSeamDelta": null,
+    "sha256": "0c1c4395a4d064c25adc10be48039c6e6b0840af927671d07bedde2a5ea1d1ef"
+  },
+  {
+    "id": "ingredient_deselect",
+    "peakDbFS": -6.02,
+    "rmsDbFS": -28.41,
+    "duration": 0.0639,
+    "loopSeamDelta": null,
+    "sha256": "0d138569695f5c7ee39fd253c27afffab9681fe0cacb609d5637476a248a0ed3"
+  },
+  {
+    "id": "customer_select",
+    "peakDbFS": -8.79,
+    "rmsDbFS": -24.0,
+    "duration": 0.0433,
+    "loopSeamDelta": null,
+    "sha256": "c882834fa55c3294c77e05b188a0f5d83d23952753091f966be4fcf4a9c3b0ed"
+  },
+  {
+    "id": "order_select",
+    "peakDbFS": -6.02,
+    "rmsDbFS": -24.33,
+    "duration": 0.3828,
+    "loopSeamDelta": null,
+    "sha256": "9904442b3649a0b5f44924f77f308731c64f738c1984e4b1dba647cadd9e7702"
+  },
+  {
+    "id": "ui_confirm",
+    "peakDbFS": -13.71,
+    "rmsDbFS": -24.0,
+    "duration": 0.2898,
+    "loopSeamDelta": null,
+    "sha256": "affb96d4a51f963ee53c091636cfbc4c358a17791942719a9486d8d399a80a60"
+  },
+  {
+    "id": "ui_cancel",
+    "peakDbFS": -7.55,
+    "rmsDbFS": -24.0,
+    "duration": 0.0698,
+    "loopSeamDelta": null,
+    "sha256": "c7987ad439797eec69b26d9cdc9ce68bf514fd8753c89d95d272b5208d6d4d08"
+  },
+  {
+    "id": "ui_error",
+    "peakDbFS": -7.99,
+    "rmsDbFS": -24.0,
+    "duration": 0.1646,
+    "loopSeamDelta": null,
+    "sha256": "10f0ff3f8d0714e4340950a9eb535eb5fdfce196dee408aca3f76381adbf15a8"
+  },
+  {
+    "id": "cup_place",
+    "peakDbFS": -6.02,
+    "rmsDbFS": -28.84,
+    "duration": 0.5424,
+    "loopSeamDelta": null,
+    "sha256": "0d1bb31a0ff4a52f57be26a78dda73846251d4d46a9ef29473d946fe0a4f3620"
+  },
+  {
+    "id": "cup_tray",
+    "peakDbFS": -6.02,
+    "rmsDbFS": -30.72,
+    "duration": 0.6547,
+    "loopSeamDelta": null,
+    "sha256": "5c8e6276492b0faa4bc958bf56a1272132a1f3d3edccb8415817f8405eb30fc2"
+  },
+  {
+    "id": "tea_glass",
+    "peakDbFS": -6.02,
+    "rmsDbFS": -23.78,
+    "duration": 0.2096,
+    "loopSeamDelta": null,
+    "sha256": "5c665f8c65a51931194c46996cf08dc0decab48d8ec2713d41daa34e1bd800e1"
+  },
+  {
+    "id": "dallah_handle",
+    "peakDbFS": -6.02,
+    "rmsDbFS": -25.17,
+    "duration": 0.3515,
+    "loopSeamDelta": null,
+    "sha256": "a12c6eaf8b56946ea97fe77ef159e5e7644edaa9491933c7787f98ebbf32b06f"
+  },
+  {
+    "id": "tray_place",
+    "peakDbFS": -6.02,
+    "rmsDbFS": -25.53,
+    "duration": 0.2518,
+    "loopSeamDelta": null,
+    "sha256": "f437997d2a2832600dbf6da2fb78490da480f78bc6a3a7e3b09bbbfb0413be6f"
+  },
+  {
+    "id": "meat_place",
+    "peakDbFS": -9.42,
+    "rmsDbFS": -23.0,
+    "duration": 0.118,
+    "loopSeamDelta": null,
+    "sha256": "53081d6f172a030faf10d1adaf973ca4a683f606d831c2934879fa5e3fb441b2"
+  },
+  {
+    "id": "footstep_1",
+    "peakDbFS": -6.02,
+    "rmsDbFS": -26.8,
+    "duration": 0.2496,
+    "loopSeamDelta": null,
+    "sha256": "2aab194116e49b42f10a880730891ba18e77d207fd60e34783de52fc6e11d9a0"
+  },
+  {
+    "id": "footstep_2",
+    "peakDbFS": -6.02,
+    "rmsDbFS": -26.0,
+    "duration": 0.2516,
+    "loopSeamDelta": null,
+    "sha256": "2b9fe59f803e5e73983c390088ae84af01f70bc9588acceff8643bbab8b04854"
+  },
+  {
+    "id": "footstep_3",
+    "peakDbFS": -6.02,
+    "rmsDbFS": -25.24,
+    "duration": 0.2514,
+    "loopSeamDelta": null,
+    "sha256": "a10d6946411788d2d2044a446a3ee07f836f99587c2d05d1ba1cf50422cd4bd3"
+  },
+  {
+    "id": "shawarma_cut",
+    "peakDbFS": -7.46,
+    "rmsDbFS": -23.0,
+    "duration": 0.31,
+    "loopSeamDelta": null,
+    "sha256": "36e4174d01e183a4ccbee2262fe7d624624971ea4c8568b1bb21a255779b936a"
+  },
+  {
+    "id": "vegetables_add",
+    "peakDbFS": -9.86,
+    "rmsDbFS": -23.0,
+    "duration": 0.285,
+    "loopSeamDelta": null,
+    "sha256": "f0aa0c3450d422cbaa2aa387f43eb0d81437ac34c86707cf4d278cee166c0e5b"
+  },
+  {
+    "id": "pickles_add",
+    "peakDbFS": -16.14,
+    "rmsDbFS": -23.0,
+    "duration": 0.255,
+    "loopSeamDelta": null,
+    "sha256": "7816e4902b0b6af56f356f24e27a3a7124cea2de2627e88517f0a493fa6a64c1"
+  },
+  {
+    "id": "sauce_add",
+    "peakDbFS": -10.2,
+    "rmsDbFS": -23.0,
+    "duration": 0.35,
+    "loopSeamDelta": null,
+    "sha256": "07194d911d47755c00bd0abef6e882dd67e3d779b1581c23b14cf4d03a2ff3e3"
+  },
+  {
+    "id": "shawarma_wrap",
+    "peakDbFS": -9.72,
+    "rmsDbFS": -23.0,
+    "duration": 0.45,
+    "loopSeamDelta": null,
+    "sha256": "c06f69e9755d37ae17b0181afb051bbd13141511f909dc65e73f9b28934379c9"
+  },
+  {
+    "id": "fries_container",
+    "peakDbFS": -9.45,
+    "rmsDbFS": -23.0,
+    "duration": 0.37,
+    "loopSeamDelta": null,
+    "sha256": "23ec49ae3b9d9bd3389b0b4be444a9c149a9a8611e5e58651c7d32000381fe91"
+  },
+  {
+    "id": "falafel_crisp",
+    "peakDbFS": -7.24,
+    "rmsDbFS": -23.0,
+    "duration": 0.26,
+    "loopSeamDelta": null,
+    "sha256": "17c0cf77079ec32e6cd8daf90f80a35f2a98efa761a8d4403a45a149a52e65b4"
+  },
+  {
+    "id": "coffee_pour",
+    "peakDbFS": -9.04,
+    "rmsDbFS": -23.0,
+    "duration": 0.85,
+    "loopSeamDelta": null,
+    "sha256": "2888986f2ab2116d34d6f999528046f12fc0d2edb2bcc51c4e61c386b3530b85"
+  },
+  {
+    "id": "tea_pour",
+    "peakDbFS": -10.49,
+    "rmsDbFS": -23.0,
+    "duration": 1.05,
+    "loopSeamDelta": null,
+    "sha256": "06b96f5bc9979962543ca097aed657a20519a834e9a3a2f16e66626730c9e7b1"
+  },
+  {
+    "id": "spoon_stir",
+    "peakDbFS": -11.92,
+    "rmsDbFS": -23.0,
+    "duration": 0.71,
+    "loopSeamDelta": null,
+    "sha256": "470355b36b1d8f6bfb370de4faada63d398dfae4b83bf87b34866ac40aad65cd"
+  },
+  {
+    "id": "turkish_coffee_prepare",
+    "peakDbFS": -11.02,
+    "rmsDbFS": -23.0,
+    "duration": 0.7,
+    "loopSeamDelta": null,
+    "sha256": "71868446c0be4b87bc6d9cff7846c0a3e66e903b76bc281bc765b6b81ec8d6c0"
+  },
+  {
+    "id": "tea_prepare",
+    "peakDbFS": -8.04,
+    "rmsDbFS": -23.0,
+    "duration": 0.75,
+    "loopSeamDelta": null,
+    "sha256": "b5b3548595d265d13c4a7ca39ab56205238ae42ce39bc1455e25f9a9d85c1610"
+  },
+  {
+    "id": "fries_prepare",
+    "peakDbFS": -9.45,
+    "rmsDbFS": -23.0,
+    "duration": 0.9,
+    "loopSeamDelta": null,
+    "sha256": "5febec2ab88696d6d394951fa749c93db247e3fe492caf6eca07b636cee0c3ea"
+  },
+  {
+    "id": "coin_collect",
+    "peakDbFS": -9.42,
+    "rmsDbFS": -23.0,
+    "duration": 0.755,
+    "loopSeamDelta": null,
+    "sha256": "405c8b4f93d370e85be6a7de18175d0471342f4dbdeff820b36a5d0a04909ded"
+  },
+  {
+    "id": "reward_small",
+    "peakDbFS": -10.7,
+    "rmsDbFS": -23.0,
+    "duration": 0.86,
+    "loopSeamDelta": null,
+    "sha256": "afa47a5335caeeff407143c6442a00b380ee31c7aaaece5151654c4ca2b0c04e"
+  },
+  {
+    "id": "reward_large",
+    "peakDbFS": -10.81,
+    "rmsDbFS": -23.0,
+    "duration": 1.07,
+    "loopSeamDelta": null,
+    "sha256": "93382bed075330318525dffe95bb3dc187c0f73df7539a372c6eaa3432321a6e"
+  },
+  {
+    "id": "upgrade_purchase",
+    "peakDbFS": -10.24,
+    "rmsDbFS": -23.0,
+    "duration": 0.965,
+    "loopSeamDelta": null,
+    "sha256": "f1339a6160b33f2ab8f66161922eef63409dd35def396892afc4f882e87d5232"
+  },
+  {
+    "id": "item_unlock",
+    "peakDbFS": -9.36,
+    "rmsDbFS": -23.0,
+    "duration": 0.86,
+    "loopSeamDelta": null,
+    "sha256": "1ff4969d4b38f2e50247b96792de76cbf2e4721380ee76b1755e4b070a0db837"
+  },
+  {
+    "id": "sticker_unlock",
+    "peakDbFS": -9.9,
+    "rmsDbFS": -23.0,
+    "duration": 0.86,
+    "loopSeamDelta": null,
+    "sha256": "2b7feca1f38cdb7642b27d259713e0280ff9d000d3f2d8842e7438d8af15e96f"
+  },
+  {
+    "id": "achievement_unlock",
+    "peakDbFS": -10.64,
+    "rmsDbFS": -23.0,
+    "duration": 0.965,
+    "loopSeamDelta": null,
+    "sha256": "cf96813cf7ebf34ee72cd09959e11c6600828e4d295018f6ab5e304bbc9f1b57"
+  },
+  {
+    "id": "day_complete",
+    "peakDbFS": -11.34,
+    "rmsDbFS": -23.0,
+    "duration": 1.175,
+    "loopSeamDelta": null,
+    "sha256": "eecb7c90b5db083f5ef01bfe5c98bc30abac328de266142cfdb166a31091d25b"
+  },
+  {
+    "id": "game_over",
+    "peakDbFS": -10.83,
+    "rmsDbFS": -23.0,
+    "duration": 0.965,
+    "loopSeamDelta": null,
+    "sha256": "2d1d049ad364758318263ea49400ebb4bf890b888b891a8e4655969f8f323b88"
+  },
+  {
+    "id": "timer_start",
+    "peakDbFS": -13.06,
+    "rmsDbFS": -23.0,
+    "duration": 0.325,
+    "loopSeamDelta": null,
+    "sha256": "cdcff00bfdaac6c14df50349e673cf4088108d06dfe62dd5994c47a923915e75"
+  },
+  {
+    "id": "timer_low",
+    "peakDbFS": -12.92,
+    "rmsDbFS": -23.0,
+    "duration": 0.325,
+    "loopSeamDelta": null,
+    "sha256": "c9b1a59021206a45e51b0e8c1617aeee5fd3936ed9aa4f6f2d887d598ac4b62c"
+  },
+  {
+    "id": "timer_tick",
+    "peakDbFS": -14.38,
+    "rmsDbFS": -23.0,
+    "duration": 0.22,
+    "loopSeamDelta": null,
+    "sha256": "0484b7d827c3cfff16b92c257d0e32be2a6babba08c1530a1b1123d774a8cd0d"
+  },
+  {
+    "id": "timer_final",
+    "peakDbFS": -12.77,
+    "rmsDbFS": -23.0,
+    "duration": 0.325,
+    "loopSeamDelta": null,
+    "sha256": "b2183a19d68716127b0cad7aca0d9bde4143de8fa9262ade29ad15b63b8f80a0"
+  },
+  {
+    "id": "timer_zero",
+    "peakDbFS": -13.59,
+    "rmsDbFS": -23.0,
+    "duration": 0.43,
+    "loopSeamDelta": null,
+    "sha256": "8216cddcf76900f90acda7daac040779cdc0b00b335e771058824440e9d2d11b"
+  },
+  {
+    "id": "abu_greeting_1",
+    "peakDbFS": -12.51,
+    "rmsDbFS": -23.0,
+    "duration": 0.485,
+    "loopSeamDelta": null,
+    "sha256": "df0f149861209b5aaca244fc3db40a367e8fd51ad8a0ad44db1575cbe9947bc9"
+  },
+  {
+    "id": "abu_greeting_2",
+    "peakDbFS": -12.64,
+    "rmsDbFS": -23.0,
+    "duration": 0.485,
+    "loopSeamDelta": null,
+    "sha256": "afba52129301578aa48bbadff086b87c762e432a06ca9cc092d51038281a7d46"
+  },
+  {
+    "id": "abu_correct_1",
+    "peakDbFS": -11.6,
+    "rmsDbFS": -23.0,
+    "duration": 0.355,
+    "loopSeamDelta": null,
+    "sha256": "2400c380df622a548c1642127546b413b4cc787018cc794818529e1be8209fff"
+  },
+  {
+    "id": "abu_correct_2",
+    "peakDbFS": -11.73,
+    "rmsDbFS": -23.0,
+    "duration": 0.355,
+    "loopSeamDelta": null,
+    "sha256": "dc63ea8299d139ea4574f2d88c1e0341c6832f47b189f92944858e52c92b9f6f"
+  },
+  {
+    "id": "abu_wrong_1",
+    "peakDbFS": -13.57,
+    "rmsDbFS": -23.0,
+    "duration": 0.3,
+    "loopSeamDelta": null,
+    "sha256": "3ab14a719a4a78c1c6a7db826702eb882cfe87a46cdf13860d00b648cd5c0fa4"
+  },
+  {
+    "id": "abu_wrong_2",
+    "peakDbFS": -13.67,
+    "rmsDbFS": -23.0,
+    "duration": 0.3,
+    "loopSeamDelta": null,
+    "sha256": "d648a9ef2ffad8dbdacc51f8ec1b85a9fd4bbaf220945f3c0d3b1165c10c0ea3"
+  },
+  {
+    "id": "abu_impatient_1",
+    "peakDbFS": -11.91,
+    "rmsDbFS": -23.0,
+    "duration": 0.385,
+    "loopSeamDelta": null,
+    "sha256": "08b9c4452bb8557b6834102e841f582cc97e37fa6c2caaa59d2964b7b102a645"
+  },
+  {
+    "id": "abu_impatient_2",
+    "peakDbFS": -12.02,
+    "rmsDbFS": -23.0,
+    "duration": 0.385,
+    "loopSeamDelta": null,
+    "sha256": "506bef7312dc8ae0c0042d54f2da5bb6426f9e6cc64d3149b3773151b4e1e76c"
+  },
+  {
+    "id": "abu_celebrate_1",
+    "peakDbFS": -11.77,
+    "rmsDbFS": -23.0,
+    "duration": 0.64,
+    "loopSeamDelta": null,
+    "sha256": "af6cac3a37b51ae3d65d1f7c5f6b819abcfa085fb9df2a928312c2bfe82c8104"
+  },
+  {
+    "id": "abu_celebrate_2",
+    "peakDbFS": -11.88,
+    "rmsDbFS": -23.0,
+    "duration": 0.64,
+    "loopSeamDelta": null,
+    "sha256": "5fc66cf51b2dcbbca323187f53cab757fada04ed651ca31697299ad20225d07e"
+  },
+  {
+    "id": "abu_no_coins_1",
+    "peakDbFS": -12.52,
+    "rmsDbFS": -23.0,
+    "duration": 0.485,
+    "loopSeamDelta": null,
+    "sha256": "f58682a4124e8f91f952be86db0078664a8e1900b0cb7e4c26aa7728129bb1f0"
+  },
+  {
+    "id": "abu_no_coins_2",
+    "peakDbFS": -12.63,
+    "rmsDbFS": -23.0,
+    "duration": 0.485,
+    "loopSeamDelta": null,
+    "sha256": "59df12d9385a6f64c43831da07810a2e752cb162920f36159120222ee811e718"
+  },
+  {
+    "id": "abu_upgrade_1",
+    "peakDbFS": -12.19,
+    "rmsDbFS": -23.0,
+    "duration": 0.435,
+    "loopSeamDelta": null,
+    "sha256": "3f39930fb5be3abe2338d1e0c96a647753eb68b73f8830448f4d7c5e7e1eb0eb"
+  },
+  {
+    "id": "abu_upgrade_2",
+    "peakDbFS": -12.33,
+    "rmsDbFS": -23.0,
+    "duration": 0.435,
+    "loopSeamDelta": null,
+    "sha256": "51dc98afb34890de3db28d10673bf89ccd76b435feb1ea3038a3c88d63d1cf70"
+  },
+  {
+    "id": "abu_warning_1",
+    "peakDbFS": -11.47,
+    "rmsDbFS": -23.0,
+    "duration": 0.345,
+    "loopSeamDelta": null,
+    "sha256": "52f0f3685433e0169a76906f77bf8ae1af920cbbb4b90c90d289c856a0eaf699"
+  },
+  {
+    "id": "abu_warning_2",
+    "peakDbFS": -11.65,
+    "rmsDbFS": -23.0,
+    "duration": 0.345,
+    "loopSeamDelta": null,
+    "sha256": "01ba7890032059defa31f8f7ab23f5ff7309b678a214c3e69f8bb4b07e116be4"
+  },
+  {
+    "id": "young_man_order_1",
+    "peakDbFS": -13.69,
+    "rmsDbFS": -23.0,
+    "duration": 0.435,
+    "loopSeamDelta": null,
+    "sha256": "5cfe10197b37c1f307a7c532d29c0da8a6d793c5b694bffba1552ef99d2adcd0"
+  },
+  {
+    "id": "young_man_order_2",
+    "peakDbFS": -13.74,
+    "rmsDbFS": -23.0,
+    "duration": 0.435,
+    "loopSeamDelta": null,
+    "sha256": "198f6f8a3f252bb4f24900be80c4e2a79679203e4a3ffb3997888dab625586c0"
+  },
+  {
+    "id": "young_man_happy_1",
+    "peakDbFS": -12.98,
+    "rmsDbFS": -23.0,
+    "duration": 0.355,
+    "loopSeamDelta": null,
+    "sha256": "ab72cf5a3f8d707ddc1ffbbe47a9052596b3bfb978149469c1000ad4e8731d18"
+  },
+  {
+    "id": "young_man_happy_2",
+    "peakDbFS": -13.09,
+    "rmsDbFS": -23.0,
+    "duration": 0.355,
+    "loopSeamDelta": null,
+    "sha256": "c062e7603f720093a31f1e405bf490bdd2c4a5ffadd7249dce27e31c3dd44d6b"
+  },
+  {
+    "id": "young_man_impatient_1",
+    "peakDbFS": -13.35,
+    "rmsDbFS": -23.0,
+    "duration": 0.385,
+    "loopSeamDelta": null,
+    "sha256": "78e7dfe8cb5ff0f9519982d6abbf1b4bc495e1ca8925777e0d9a9b95eebe82ff"
+  },
+  {
+    "id": "young_man_angry_1",
+    "peakDbFS": -13.84,
+    "rmsDbFS": -23.0,
+    "duration": 0.445,
+    "loopSeamDelta": null,
+    "sha256": "40a85a9cf0eba82606a61cf81e89b0a3711914835f017c9c31463411626ad8b3"
+  },
+  {
+    "id": "young_man_thanks_1",
+    "peakDbFS": -13.85,
+    "rmsDbFS": -23.0,
+    "duration": 0.465,
+    "loopSeamDelta": null,
+    "sha256": "876cd245b0251d42fbb23c675d0e30dafe966302c5c0a0fb700bfc5542d00760"
+  },
+  {
+    "id": "young_man_disappointed_1",
+    "peakDbFS": -15.23,
+    "rmsDbFS": -23.0,
+    "duration": 0.4,
+    "loopSeamDelta": null,
+    "sha256": "58757fdeb46b1de37a2dd517c346d16d4e8789ec07fe3446250d57b68bde1dee"
+  },
+  {
+    "id": "middle_aged_man_order_1",
+    "peakDbFS": -12.85,
+    "rmsDbFS": -23.0,
+    "duration": 0.435,
+    "loopSeamDelta": null,
+    "sha256": "8fb86aae4426713396fe6fbaee603fbc7cb5eee28b948467fa5682c5e68eecba"
+  },
+  {
+    "id": "middle_aged_man_order_2",
+    "peakDbFS": -12.95,
+    "rmsDbFS": -23.0,
+    "duration": 0.435,
+    "loopSeamDelta": null,
+    "sha256": "507ec41fef5e51893a4b854bf8ec26d668539c6036b8dc97723644aa7982501b"
+  },
+  {
+    "id": "middle_aged_man_happy_1",
+    "peakDbFS": -12.17,
+    "rmsDbFS": -23.0,
+    "duration": 0.355,
+    "loopSeamDelta": null,
+    "sha256": "b4e25746b030e9ec8cc46064ba2ce30c67e44a34b83347981ce778773a9740a2"
+  },
+  {
+    "id": "middle_aged_man_happy_2",
+    "peakDbFS": -12.25,
+    "rmsDbFS": -23.0,
+    "duration": 0.355,
+    "loopSeamDelta": null,
+    "sha256": "c8cb55797c59af07524d8d77719c114c0e92c817b98c2eb55a5ce3f162453703"
+  },
+  {
+    "id": "middle_aged_man_impatient_1",
+    "peakDbFS": -12.55,
+    "rmsDbFS": -23.0,
+    "duration": 0.385,
+    "loopSeamDelta": null,
+    "sha256": "a248534620637aa281e33b17b025b87b6d794e46497fdc2d4a69632d88a1f3ee"
+  },
+  {
+    "id": "middle_aged_man_angry_1",
+    "peakDbFS": -12.94,
+    "rmsDbFS": -23.0,
+    "duration": 0.445,
+    "loopSeamDelta": null,
+    "sha256": "5e3a04ff2920db1db00baafbb4525c61d6f295f5f7aa483872f5af82b408fcd1"
+  },
+  {
+    "id": "middle_aged_man_thanks_1",
+    "peakDbFS": -13.01,
+    "rmsDbFS": -23.0,
+    "duration": 0.465,
+    "loopSeamDelta": null,
+    "sha256": "69335f9cc18852917461e03163825bf693f1429f891c440d06bd793089a3a71f"
+  },
+  {
+    "id": "middle_aged_man_disappointed_1",
+    "peakDbFS": -14.43,
+    "rmsDbFS": -23.0,
+    "duration": 0.4,
+    "loopSeamDelta": null,
+    "sha256": "5043a6cf8a84a1a3090d3f64d1b4835b06ea0d324c8bee5e71c972f955eba0f2"
+  },
+  {
+    "id": "elderly_order_1",
+    "peakDbFS": -13.05,
+    "rmsDbFS": -23.0,
+    "duration": 0.435,
+    "loopSeamDelta": null,
+    "sha256": "5bc57d5c99c6d1214b5e19495b118a2dbfe47939e50ad63fdc770653d4925a76"
+  },
+  {
+    "id": "elderly_order_2",
+    "peakDbFS": -13.12,
+    "rmsDbFS": -23.0,
+    "duration": 0.435,
+    "loopSeamDelta": null,
+    "sha256": "9b306e0af3ff948e51b54549f3e2ea72ac7334cbfa2ec9ba3d923feba45d323d"
+  },
+  {
+    "id": "elderly_happy_1",
+    "peakDbFS": -12.4,
+    "rmsDbFS": -23.0,
+    "duration": 0.355,
+    "loopSeamDelta": null,
+    "sha256": "a2586563464d6002d9d1de8f6cdc6fca5362450bbbddd66e324efdda657a0e04"
+  },
+  {
+    "id": "elderly_happy_2",
+    "peakDbFS": -12.41,
+    "rmsDbFS": -23.0,
+    "duration": 0.355,
+    "loopSeamDelta": null,
+    "sha256": "a9005a6fd0a9fbf1b69c1df9b987179b73cf9738cb64df18e7c1b7487d06e4da"
+  },
+  {
+    "id": "elderly_impatient_1",
+    "peakDbFS": -12.78,
+    "rmsDbFS": -23.0,
+    "duration": 0.385,
+    "loopSeamDelta": null,
+    "sha256": "43384a9343984281bcbb4d9f7ca0418fe432a83c3b44361a1aa4ef6e27d68f63"
+  },
+  {
+    "id": "elderly_angry_1",
+    "peakDbFS": -13.22,
+    "rmsDbFS": -23.0,
+    "duration": 0.445,
+    "loopSeamDelta": null,
+    "sha256": "90387cb52c53253c13f2564d8ae5e7b12f489081a6b482e6c5738538bc931b36"
+  },
+  {
+    "id": "elderly_thanks_1",
+    "peakDbFS": -13.22,
+    "rmsDbFS": -23.0,
+    "duration": 0.465,
+    "loopSeamDelta": null,
+    "sha256": "070d4ea36eb7650ceb34531164a69c7be4d2160312d2edcc048a081d5e121940"
+  },
+  {
+    "id": "elderly_disappointed_1",
+    "peakDbFS": -14.66,
+    "rmsDbFS": -23.0,
+    "duration": 0.4,
+    "loopSeamDelta": null,
+    "sha256": "b7813a26e29760053488bade39b82a8cdab4f0c338ca6f2a88643c2ee6192687"
+  },
+  {
+    "id": "hijab_woman_order_1",
+    "peakDbFS": -14.2,
+    "rmsDbFS": -23.0,
+    "duration": 0.435,
+    "loopSeamDelta": null,
+    "sha256": "4e393d492dbd32b16f0a67d90e0a50b6d501aecee3b85161e25c78a1cd9af73b"
+  },
+  {
+    "id": "hijab_woman_order_2",
+    "peakDbFS": -14.36,
+    "rmsDbFS": -23.0,
+    "duration": 0.435,
+    "loopSeamDelta": null,
+    "sha256": "24ddf28a9be7ded30569223789c44d57b8413549042a9c1f15d56312a6b700de"
+  },
+  {
+    "id": "hijab_woman_happy_1",
+    "peakDbFS": -13.58,
+    "rmsDbFS": -23.0,
+    "duration": 0.355,
+    "loopSeamDelta": null,
+    "sha256": "290eeb9cc22dfebd69ea98776bbbe9a112be2acba3ee19cec9e2c15fef965535"
+  },
+  {
+    "id": "hijab_woman_happy_2",
+    "peakDbFS": -13.72,
+    "rmsDbFS": -23.0,
+    "duration": 0.355,
+    "loopSeamDelta": null,
+    "sha256": "30f8fd4c5b7eea45c3e7239bcd8a053e1956915e2589dc3cf1cf8517d70ffaa7"
+  },
+  {
+    "id": "hijab_woman_impatient_1",
+    "peakDbFS": -13.98,
+    "rmsDbFS": -23.0,
+    "duration": 0.385,
+    "loopSeamDelta": null,
+    "sha256": "ccca635892109633ae2146cb435fe37ba163ecced9f84e8b029ed5d5b5d399bb"
+  },
+  {
+    "id": "hijab_woman_angry_1",
+    "peakDbFS": -14.4,
+    "rmsDbFS": -23.0,
+    "duration": 0.445,
+    "loopSeamDelta": null,
+    "sha256": "fa1ba37d88671cbe902a3f0e8745217342772b72828c903d8fefe1519eb9dac4"
+  },
+  {
+    "id": "hijab_woman_thanks_1",
+    "peakDbFS": -14.42,
+    "rmsDbFS": -23.0,
+    "duration": 0.465,
+    "loopSeamDelta": null,
+    "sha256": "287df0cff3d216727e4528dd9ed410aeab42e6361dc8a5aed945e7a6c32b09c5"
+  },
+  {
+    "id": "hijab_woman_disappointed_1",
+    "peakDbFS": -15.8,
+    "rmsDbFS": -23.0,
+    "duration": 0.4,
+    "loopSeamDelta": null,
+    "sha256": "8975d7017ba13723294fd59ff90b835d833978a092e01bf482b5cff05e9b2725"
+  },
+  {
+    "id": "student_order_1",
+    "peakDbFS": -14.61,
+    "rmsDbFS": -23.0,
+    "duration": 0.435,
+    "loopSeamDelta": null,
+    "sha256": "418d08833197f15ae6962421c633119c47df224c2eec00f0b477b5cdf93f2bf2"
+  },
+  {
+    "id": "student_order_2",
+    "peakDbFS": -14.68,
+    "rmsDbFS": -23.0,
+    "duration": 0.435,
+    "loopSeamDelta": null,
+    "sha256": "929b32b4a3742ee382d4dd9275f1aec3b93ed10357d7da70389081fb2b4dbb1b"
+  },
+  {
+    "id": "student_happy_1",
+    "peakDbFS": -13.99,
+    "rmsDbFS": -23.0,
+    "duration": 0.355,
+    "loopSeamDelta": null,
+    "sha256": "b91fdf8818f167db927f73b443329847e6aa402c78d5b826d178bea50f627fde"
+  },
+  {
+    "id": "student_happy_2",
+    "peakDbFS": -14.03,
+    "rmsDbFS": -23.0,
+    "duration": 0.355,
+    "loopSeamDelta": null,
+    "sha256": "aa24554d8164b8df4681979349027f0e0524ec2f39344c16958a810400b02d05"
+  },
+  {
+    "id": "student_impatient_1",
+    "peakDbFS": -14.32,
+    "rmsDbFS": -23.0,
+    "duration": 0.385,
+    "loopSeamDelta": null,
+    "sha256": "af44b501292a9981bdc7f21547cc0eec1bbcd4bd78885d181800ba8775cc6286"
+  },
+  {
+    "id": "student_angry_1",
+    "peakDbFS": -14.78,
+    "rmsDbFS": -23.0,
+    "duration": 0.445,
+    "loopSeamDelta": null,
+    "sha256": "b83711229a5ccb914f9c5c6fb8a4798221f848646484bdc0dd536eee53e405f4"
+  },
+  {
+    "id": "student_thanks_1",
+    "peakDbFS": -14.82,
+    "rmsDbFS": -23.0,
+    "duration": 0.465,
+    "loopSeamDelta": null,
+    "sha256": "28a6163f57ef559ad4a4ccd7fe75e427f769633627396ffc7a2d4e9ed50da3b1"
+  },
+  {
+    "id": "student_disappointed_1",
+    "peakDbFS": -16.24,
+    "rmsDbFS": -23.0,
+    "duration": 0.4,
+    "loopSeamDelta": null,
+    "sha256": "67189d3e8a436470bed7daf0c998dd74c509ea473a954ec648c30345f161c795"
+  },
+  {
+    "id": "office_worker_order_1",
+    "peakDbFS": -13.42,
+    "rmsDbFS": -23.0,
+    "duration": 0.435,
+    "loopSeamDelta": null,
+    "sha256": "44ef79ac3ff80fe49e238f0671c3f694a8d8cb545ec309607cb870cfd0d183f4"
+  },
+  {
+    "id": "office_worker_order_2",
+    "peakDbFS": -13.5,
+    "rmsDbFS": -23.0,
+    "duration": 0.435,
+    "loopSeamDelta": null,
+    "sha256": "6cc6729adc13d8d9699f076c290fe8eb608198f258b63ecf4ce5e63397fe3ac8"
+  },
+  {
+    "id": "office_worker_happy_1",
+    "peakDbFS": -12.66,
+    "rmsDbFS": -23.0,
+    "duration": 0.355,
+    "loopSeamDelta": null,
+    "sha256": "cf084de79585c12d0591bd3733f4afe3f23ffca70027ae8f9d82b1b7a7c95df8"
+  },
+  {
+    "id": "office_worker_happy_2",
+    "peakDbFS": -12.77,
+    "rmsDbFS": -23.0,
+    "duration": 0.355,
+    "loopSeamDelta": null,
+    "sha256": "35744c41455050fc2a7922ac9048888bb7bbd0065211ee19e9f167bc15e17325"
+  },
+  {
+    "id": "office_worker_impatient_1",
+    "peakDbFS": -13.07,
+    "rmsDbFS": -23.0,
+    "duration": 0.385,
+    "loopSeamDelta": null,
+    "sha256": "cf2a4173dcdf9a67e4cd08f50cd7cac4649f57e2ba1fb5cecb733261cfaabc6d"
+  },
+  {
+    "id": "office_worker_angry_1",
+    "peakDbFS": -13.61,
+    "rmsDbFS": -23.0,
+    "duration": 0.445,
+    "loopSeamDelta": null,
+    "sha256": "8e555aca3dd724bf5695fec233aaf4d2bcfecc9a1a12975f02f3f299d56ce8c0"
+  },
+  {
+    "id": "office_worker_thanks_1",
+    "peakDbFS": -13.53,
+    "rmsDbFS": -23.0,
+    "duration": 0.465,
+    "loopSeamDelta": null,
+    "sha256": "a075bbce3c003d049d061e8c24267aadd241fa5ca93f4a291f726756a9e32bed"
+  },
+  {
+    "id": "office_worker_disappointed_1",
+    "peakDbFS": -14.91,
+    "rmsDbFS": -23.0,
+    "duration": 0.4,
+    "loopSeamDelta": null,
+    "sha256": "89cee87aa3024efe2d4f280363cb8085148904b0a5056e048badd1c8efd2b29a"
+  },
+  {
+    "id": "delivery_rider_order_1",
+    "peakDbFS": -13.87,
+    "rmsDbFS": -23.0,
+    "duration": 0.435,
+    "loopSeamDelta": null,
+    "sha256": "525f544fe1552f76e024b55a8f015b7e09eb8963ba8f9925dbe8ac4f0725a2b4"
+  },
+  {
+    "id": "delivery_rider_order_2",
+    "peakDbFS": -13.89,
+    "rmsDbFS": -23.0,
+    "duration": 0.435,
+    "loopSeamDelta": null,
+    "sha256": "c96f3cfc78b9cc4c59720a5d5e569f1c50106bdc2ca4b1c7eedf3967eddfd687"
+  },
+  {
+    "id": "delivery_rider_happy_1",
+    "peakDbFS": -13.17,
+    "rmsDbFS": -23.0,
+    "duration": 0.355,
+    "loopSeamDelta": null,
+    "sha256": "222b0d327d60f1933ce41541c7213c9f9b0275becee892b51394017f3408f18f"
+  },
+  {
+    "id": "delivery_rider_happy_2",
+    "peakDbFS": -13.24,
+    "rmsDbFS": -23.0,
+    "duration": 0.355,
+    "loopSeamDelta": null,
+    "sha256": "ebb026dd617bc6ea912fcbe8168855c2d55ce5a0885ee15dbae27d74bb90619b"
+  },
+  {
+    "id": "delivery_rider_impatient_1",
+    "peakDbFS": -13.61,
+    "rmsDbFS": -23.0,
+    "duration": 0.385,
+    "loopSeamDelta": null,
+    "sha256": "d8f4acbb18e45bf09dfa8fc48265bdaae3d1fc093a6b376b620e7b11bf1175a9"
+  },
+  {
+    "id": "delivery_rider_angry_1",
+    "peakDbFS": -14.02,
+    "rmsDbFS": -23.0,
+    "duration": 0.445,
+    "loopSeamDelta": null,
+    "sha256": "b4d5cb47ca62fd4dbdef6617a474192f3547bfb87ffaa29c4a203a93115d5f94"
+  },
+  {
+    "id": "delivery_rider_thanks_1",
+    "peakDbFS": -14.04,
+    "rmsDbFS": -23.0,
+    "duration": 0.465,
+    "loopSeamDelta": null,
+    "sha256": "9a1758c179e0a66908baee724b4dfb638197901502270f2b5a5ccfc336c4a3ab"
+  },
+  {
+    "id": "delivery_rider_disappointed_1",
+    "peakDbFS": -15.37,
+    "rmsDbFS": -23.0,
+    "duration": 0.4,
+    "loopSeamDelta": null,
+    "sha256": "b6154aa9cb82047a2e1d3ca126d0b44adc9d30707c78272894a343647d67304f"
+  },
+  {
+    "id": "impatient_customer_order_1",
+    "peakDbFS": -13.96,
+    "rmsDbFS": -23.0,
+    "duration": 0.435,
+    "loopSeamDelta": null,
+    "sha256": "bc90e334782992f5a3e5fc5b36b81d8336901b4c4a081619e2b0b1d480f33453"
+  },
+  {
+    "id": "impatient_customer_order_2",
+    "peakDbFS": -14.01,
+    "rmsDbFS": -23.0,
+    "duration": 0.435,
+    "loopSeamDelta": null,
+    "sha256": "b4ea4e8f73e3f8606ababdab65fd187b4997c00862a1fe93c94538f588c82579"
+  },
+  {
+    "id": "impatient_customer_happy_1",
+    "peakDbFS": -13.3,
+    "rmsDbFS": -23.0,
+    "duration": 0.355,
+    "loopSeamDelta": null,
+    "sha256": "94610a85ae975ded8dfdec7d11e7a174ca87fbfbb6c0fc73ce3115da260c3b2b"
+  },
+  {
+    "id": "impatient_customer_happy_2",
+    "peakDbFS": -13.38,
+    "rmsDbFS": -23.0,
+    "duration": 0.355,
+    "loopSeamDelta": null,
+    "sha256": "215eff29d47362ef8c069747271ae6c79c1d7689d368a141d11a22586916e700"
+  },
+  {
+    "id": "impatient_customer_impatient_1",
+    "peakDbFS": -13.69,
+    "rmsDbFS": -23.0,
+    "duration": 0.385,
+    "loopSeamDelta": null,
+    "sha256": "c174743f16d794ecdf91e6a61a245498821c06390b54bcfa421c5fac14878032"
+  },
+  {
+    "id": "impatient_customer_angry_1",
+    "peakDbFS": -14.1,
+    "rmsDbFS": -23.0,
+    "duration": 0.445,
+    "loopSeamDelta": null,
+    "sha256": "e845da553c08e717a19aa033f766f1b9d0c362d47e94282e489d8ddb2cce0bc9"
+  },
+  {
+    "id": "impatient_customer_thanks_1",
+    "peakDbFS": -14.17,
+    "rmsDbFS": -23.0,
+    "duration": 0.465,
+    "loopSeamDelta": null,
+    "sha256": "b7f84bb0693625ccc4c390624d4f2f3bb2f0bb0a45fb54563fdd92432a770ecd"
+  },
+  {
+    "id": "impatient_customer_disappointed_1",
+    "peakDbFS": -15.54,
+    "rmsDbFS": -23.0,
+    "duration": 0.4,
+    "loopSeamDelta": null,
+    "sha256": "94e6a1dadff575f134daab53aea9abb72627168d0194f9325484be647817018f"
+  },
+  {
+    "id": "amb_rotisserie",
+    "peakDbFS": -15.33,
+    "rmsDbFS": -29.0,
+    "duration": 12.0,
+    "loopSeamDelta": 0.0,
+    "sha256": "6e632abe79d50d8391a9889c58bdd7f88cbc72f599f24228b47ea46e64c9cfae"
+  },
+  {
+    "id": "amb_restaurant",
+    "peakDbFS": -14.98,
+    "rmsDbFS": -29.0,
+    "duration": 12.0,
+    "loopSeamDelta": 0.0,
+    "sha256": "1ec8ff23097ac7438bb60e7207a76b036e083c2aa7c2b249e43d381c0676462b"
+  },
+  {
+    "id": "amb_street",
+    "peakDbFS": -14.77,
+    "rmsDbFS": -29.0,
+    "duration": 12.0,
+    "loopSeamDelta": 0.0,
+    "sha256": "f4a74d3a635c5bcf706157bd350d805bc5ef469a401f8582843660725b529ba7"
+  },
+  {
+    "id": "music_menu",
+    "peakDbFS": -6.02,
+    "rmsDbFS": -23.98,
+    "duration": 20.8695,
+    "loopSeamDelta": 0.0,
+    "sha256": "5a5f08ebbdcf460184e64828c952523f66bc1833278e03cfcb0941e155747fba"
+  },
+  {
+    "id": "music_gameplay",
+    "peakDbFS": -6.02,
+    "rmsDbFS": -23.63,
+    "duration": 40.0,
+    "loopSeamDelta": 0.0,
+    "sha256": "8fb60be91d48c49f1f0bc95f4a7eaa8b42a260a268216414b4527c32929b3a2b"
+  },
+  {
+    "id": "music_pressure",
+    "peakDbFS": -6.02,
+    "rmsDbFS": -23.22,
+    "duration": 17.7778,
+    "loopSeamDelta": 0.0,
+    "sha256": "87046f8108887c92847028e578dca1430f1fb5b4d736ed9bb7d3ab07021a1177"
+  },
+  {
+    "id": "music_results",
+    "peakDbFS": -6.02,
+    "rmsDbFS": -23.78,
+    "duration": 10.0,
+    "loopSeamDelta": 0.0,
+    "sha256": "4400633ff82f0c31bd036ed980ffbcbd12b451c5736b26f043d61602cc14b1f1"
+  },
+  {
+    "id": "music_shop",
+    "peakDbFS": -6.02,
+    "rmsDbFS": -23.83,
+    "duration": 20.8695,
+    "loopSeamDelta": 0.0,
+    "sha256": "fa9f4e0dae512c3bfb5f0c1b8e84f9205bf761667aedb696fc2a7169e9df3c53"
+  }
+]

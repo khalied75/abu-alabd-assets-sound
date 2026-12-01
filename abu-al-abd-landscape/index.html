@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أبو العبد — مكتبة الرسومات</title>
+<style>
+:root{--cream:#f8efd9;--ink:#35291f;--olive:#68743b;--gold:#d8a548;--tile:#396e70}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 system-ui,Arial,sans-serif}
+header{background:#233f3e;color:var(--cream);padding:35px max(5vw,20px)}h1{font-size:clamp(28px,4vw,52px);margin:0;letter-spacing:-1px}header p{opacity:.8;margin:6px 0}a{color:inherit}nav{display:flex;gap:18px;margin-top:18px;flex-wrap:wrap}nav a{border-bottom:1px solid #d8a548;text-decoration:none}
+main{max-width:1600px;margin:auto;padding:30px 5vw}.hero{width:100%;display:block;border-radius:16px;border:4px solid #c9ae79}
+.caption{font-size:14px;opacity:.75;margin:10px 0 25px}.toolbar{position:sticky;top:0;z-index:5;background:#f8efd9f5;padding:18px 0;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+input,select,button{font:inherit;padding:10px 14px;border:1px solid #c4b595;border-radius:8px;background:#fffaf0;color:var(--ink)}
+input{flex:1;min-width:190px}button{cursor:pointer}button:hover{background:#e8d5af}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px}
+.card{background:#fffaf0;border:1px solid #dfd1b5;border-radius:12px;overflow:hidden}.thumb{height:230px;background-color:#e9e3d6;background-image:linear-gradient(45deg,#d8d2c5 25%,transparent 25%),linear-gradient(-45deg,#d8d2c5 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#d8d2c5 75%),linear-gradient(-45deg,transparent 75%,#d8d2c5 75%);background-size:24px 24px;background-position:0 0,0 12px,12px -12px,-12px 0;display:flex;align-items:center;justify-content:center;padding:12px}
+.thumb img{width:100%;height:100%;object-fit:contain}.info{padding:14px}.info b{display:block;direction:ltr;text-align:left;overflow-wrap:anywhere;font-size:15px}.info small{display:block;direction:ltr;text-align:left;opacity:.65;font-size:12px;margin-top:4px}.tag{display:inline-block;font-size:11px;border-radius:4px;background:#e2e8d1;padding:1px 7px;margin-top:8px}
+body[data-bg="dark"] .thumb{background:#272d2b}body[data-bg="light"] .thumb{background:#fff}footer{padding:35px 0;color:#756649}
+dialog{border:0;border-radius:12px;background:var(--cream);width:min(1000px,95vw);max-height:95vh;padding:16px}dialog::backdrop{background:#102221cf}dialog .thumb{height:70vh}dialog h3{direction:ltr;text-align:left;overflow-wrap:anywhere;font-size:14px}dialog .actions{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+#empty{display:none;padding:40px;text-align:center}#count{font-size:14px}details{margin:22px 0;padding:16px;background:#eee1c8;border-radius:10px}summary{cursor:pointer;font-weight:650}
+</style>
+<header><p>LANDSCAPE ART LIBRARY · 16:9</p><h1>أبو العبد: قهوة وشاورما</h1><p>143 أصلًا رسوميًا منفصلًا · 10 وضعيات لأبو العبد · 8 زبائن × 6 حالات</p>
+<nav><a href="DynamicUI/index.html">جرّب الأشرطة الديناميكية</a><a href="#library">تصفح الأصول</a><a href="manifest.csv" download>جدول الملفات</a><a href="README.txt">دليل الاستيراد</a><a href="Preview/landscape_gameplay.png" target="_blank">فتح المعاينة</a></nav></header>
+<main><img class="hero" src="Preview/landscape_gameplay.png" alt="معاينة أفقية لمحل أبو العبد">
+<p class="caption">معاينة مرجعية مولدة للمشهد؛ ليست تركيبًا مطابقًا بالبكسل لملفات الأصول أدناه. حقول النص فارغة لإضافة التعريب داخل المحرك.</p>
+<details><summary>ملاحظات الاستخدام</summary><p>الأصول صور PNG ثابتة، بأبعاد أصلية متفاوتة. ملف manifest يسرد الأبعاد والشفافية والبصمة لكل ملف. استخدم النسخ التي تنتهي بـ v2 للنبتة ووعاء السكر وزر إضافة العملات.</p><p>بعض الرسومات تحتوي حواف شبه شفافة أو هالة لونية ناعمة؛ راجعها على خلفية لعبتك قبل الإصدار. يلزم ضبط نقاط الارتكاز، أحجام العرض، التحريك، وربط الأشرطة الديناميكية بقيم اللعبة. لا تتضمن الحزمة ملفات PSD أو Rig أو أطلس رسوم متحركة.</p></details>
+<section id="library"><div class="toolbar"><input id="search" type="search" placeholder="بحث بالاسم… shawarma / happy / coffee" aria-label="بحث">
+<select id="category" aria-label="الفئة"><option value="">كل الفئات</option></select>
+<select id="background" aria-label="خلفية المعاينة"><option value="check">شبكة الشفافية</option><option value="light">أبيض</option><option value="dark">داكن</option></select><span id="count"></span></div>
+<div id="grid" class="grid"></div><div id="empty">لا توجد نتائج.</div></section>
+<footer>Abu Al-Abd · PNG art pack · Built-in image generation · Original prompts included in Metadata/</footer></main>
+<dialog id="viewer"><div class="actions"><a id="download" download>تنزيل PNG</a><button id="close">إغلاق ×</button></div><div class="thumb"><img id="large" alt=""></div><h3 id="filename"></h3></dialog>
+<script src="assets-data.js"></script><script>
+const grid=document.getElementById('grid'),search=document.getElementById('search'),category=document.getElementById('category'),viewer=document.getElementById('viewer');
+const names={Background:'الخلفيات',Characters:'الشخصيات',Food:'الأطعمة والمشروبات',Ingredients:'المكونات',Kitchen:'أدوات المطبخ',UI:'الواجهة',Icons:'الأيقونات',Effects:'المؤثرات'};
+Object.keys(names).forEach(k=>{const o=document.createElement('option');o.value=k;o.textContent=names[k];category.append(o)});
+function render(){const q=search.value.trim().toLowerCase();const list=window.ASSETS.filter(a=>(!category.value||a.category===category.value)&&a.path.toLowerCase().includes(q));grid.replaceChildren();list.forEach(a=>{
+const card=document.createElement('article');card.className='card';const link=document.createElement('a');link.href=a.path;link.className='thumb';link.setAttribute('aria-label',a.path);
+const img=document.createElement('img');img.src=a.path;img.alt=a.path;img.loading='lazy';link.append(img);
+link.onclick=e=>{e.preventDefault();document.getElementById('large').src=a.path;document.getElementById('large').alt=a.path;document.getElementById('filename').textContent=a.path+' · '+a.width+' × '+a.height;document.getElementById('download').href=a.path;viewer.showModal()};
+const info=document.createElement('div');info.className='info';const title=document.createElement('b');title.textContent=a.path.split('/').slice(-2).join(' / ');const meta=document.createElement('small');meta.textContent=a.width+' × '+a.height+' · '+(a.bytes/1048576).toFixed(1)+' MB';const tag=document.createElement('span');tag.className='tag';tag.textContent=a.hasAlpha?'PNG · Alpha':'PNG · Background';info.append(title,meta,tag);card.append(link,info);grid.append(card)});
+document.getElementById('count').textContent=list.length+' ملف';document.getElementById('empty').style.display=list.length?'none':'block'}
+search.oninput=render;category.onchange=render;document.getElementById('background').onchange=e=>document.body.dataset.bg=e.target.value;document.getElementById('close').onclick=()=>viewer.close();render();
+</script></html>

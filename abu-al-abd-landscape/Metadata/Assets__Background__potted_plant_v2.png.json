@@ -1,0 +1,9 @@
+{
+  "path": "Assets/Background/potted_plant_v2.png",
+  "description": "Remove ALL background residue from this potted plant. Keep exactly the illustrated plant and pot only. Everything outside its crisp silhouette must be fully transparent zero alpha, including between leaves. No glow, no halo, no dust, no grey or white pixels outside object. Preserve colors and illustration.",
+  "prompt": "Remove ALL background residue from this potted plant. Keep exactly the illustrated plant and pot only. Everything outside its crisp silhouette must be fully transparent zero alpha, including between leaves. No glow, no halo, no dust, no grey or white pixels outside object. Preserve colors and illustration.",
+  "status": "generated",
+  "source": "C:\\Users\\khkh7\\.codex\\generated_images\\01a22c4c-1605-7531-9d9a-d182ea735086\\exec-bb061c96-d3d7-40a9-9ac1-8a5f7a041f9b.png",
+  "transparent": true,
+  "ref": "revision"
+}

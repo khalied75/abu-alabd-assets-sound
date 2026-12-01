@@ -1,0 +1,18 @@
+{
+  "mode": "Unit tests with mocked Web Audio; not real browser playback",
+  "checks": [
+    "gesture gate",
+    "scene loops and deduplication",
+    "independent pause reasons",
+    "timer easy one-shot thresholds and day end",
+    "timer medium one-shot thresholds and day end",
+    "timer hard one-shot thresholds and day end",
+    "menu suppresses timer",
+    "settings persistence",
+    "stop cleanup",
+    "dispose"
+  ],
+  "passed": 10,
+  "browserTest": "Edge failed to launch (crashpad named-pipe error). No browser playback or screenshots verified.",
+  "typescript": "strict compile passed for manager and React example"
+}

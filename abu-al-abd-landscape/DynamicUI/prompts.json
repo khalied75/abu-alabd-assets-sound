@@ -1,0 +1,27 @@
+[
+  {
+    "path": "Assets/UI/HUD/time_progress_bar.png",
+    "prompt": "Use case: precise-object-edit. Edit target: supplied game UI bar. REMOVE ALL GREEN FILL completely, replacing it with the same empty warm cream recessed track across the ENTIRE interior. Keep the gold/brown frame, exact orientation, silhouette, proportions, canvas dimensions and placement unchanged. This is the empty BACKGROUND layer for a programmatically filled bar. Zero progress, no green pixels, no icons, no text. Preserve transparent background; remove external glows/halos. Single empty bar only.",
+    "source": "C:\\Users\\khkh7\\.codex\\generated_images\\01a22c4c-1605-7531-9d9a-d182ea735086\\exec-7d126f0d-42e5-410c-a25f-ed1a28ebf48b.png"
+  },
+  {
+    "path": "Assets/UI/Orders/progress_bar.png",
+    "prompt": "Use case: precise-object-edit. Edit target: supplied game UI bar. REMOVE ALL GREEN FILL completely, replacing it with the same empty warm cream recessed track across the ENTIRE interior. Keep the gold/brown frame, exact orientation, silhouette, proportions, canvas dimensions and placement unchanged. This is the empty BACKGROUND layer for a programmatically filled bar. Zero progress, no green pixels, no icons, no text. Preserve transparent background; remove external glows/halos. Single empty bar only.",
+    "source": "C:\\Users\\khkh7\\.codex\\generated_images\\01a22c4c-1605-7531-9d9a-d182ea735086\\exec-3db08864-fb5d-4316-afdb-4a49c4eb2292.png"
+  },
+  {
+    "path": "Assets/UI/Orders/patience_bar.png",
+    "prompt": "Use case: precise-object-edit. Edit target: supplied game UI bar. REMOVE ALL GREEN FILL completely, replacing it with the same empty warm cream recessed track across the ENTIRE interior. Keep the gold/brown frame, exact orientation, silhouette, proportions, canvas dimensions and placement unchanged. This is the empty BACKGROUND layer for a programmatically filled bar. Zero progress, no green pixels, no icons, no text. Preserve transparent background; remove external glows/halos. Single empty bar only.",
+    "source": "C:\\Users\\khkh7\\.codex\\generated_images\\01a22c4c-1605-7531-9d9a-d182ea735086\\exec-fcfafdd9-4055-4366-be15-1dc179f13eca.png"
+  },
+  {
+    "path": "Assets/UI/HUD/star_rating.png",
+    "prompt": "Edit target game rating panel. Remove all three gold stars completely and leave entire interior blank warm cream. Preserve original gold frame, outline, proportions, position and canvas size. No symbols, stars, slots, text or numbers. Genuine transparency outside panel. This will be background layer; stars are independent runtime sprites.",
+    "source": "C:\\Users\\khkh7\\.codex\\generated_images\\01a22c4c-1605-7531-9d9a-d182ea735086\\exec-bc809450-5820-4bcd-8e12-13c39aaa1ef5.png"
+  },
+  {
+    "path": "Assets/UI/Dynamic/fill_green_texture.png",
+    "prompt": "Game UI fill texture ONLY. A completely full-bleed opaque rectangle of muted olive green, very subtle hand-painted mottled shading, a modest lighter band across upper edge and slightly darker bottom. Flat uniform continuous color surface extending to every edge. No border, no frame, no empty margin, no rounded shape, no objects, no text, no symbols. This is a texture to be clipped programmatically inside a dynamic progress bar. Landscape 3:1.",
+    "source": "C:\\Users\\khkh7\\.codex\\generated_images\\01a22c4c-1605-7531-9d9a-d182ea735086\\exec-abc4222d-6c47-415e-bc45-0de19d3a5d38.png"
+  }
+]

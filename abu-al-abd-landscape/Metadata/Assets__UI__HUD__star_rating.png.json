@@ -1,0 +1,9 @@
+{
+  "path": "Assets/UI/HUD/star_rating.png",
+  "description": "Edit target game rating panel. Remove all three gold stars completely and leave entire interior blank warm cream. Preserve original gold frame, outline, proportions, position and canvas size. No symbols, stars, slots, text or numbers. Genuine transparency outside panel. This will be background layer; stars are independent runtime sprites.",
+  "transparent": true,
+  "status": "generated",
+  "source": "C:\\Users\\khkh7\\.codex\\generated_images\\01a22c4c-1605-7531-9d9a-d182ea735086\\exec-bc809450-5820-4bcd-8e12-13c39aaa1ef5.png",
+  "prompt": "Edit target game rating panel. Remove all three gold stars completely and leave entire interior blank warm cream. Preserve original gold frame, outline, proportions, position and canvas size. No symbols, stars, slots, text or numbers. Genuine transparency outside panel. This will be background layer; stars are independent runtime sprites.",
+  "revision": "dynamic-ui"
+}

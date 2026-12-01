@@ -1,0 +1,9 @@
+{
+  "path": "Assets/Food/Falafel/sandwich.png",
+  "description": "One falafel sandwich in Arabic bread with green falafel, tahini, tomato and parsley.",
+  "transparent": true,
+  "ref": "scene",
+  "status": "generated",
+  "source": "C:\\Users\\khkh7\\.codex\\generated_images\\01a22c4c-1605-7531-9d9a-d182ea735086\\exec-a738abdd-7537-482a-ae8d-1ae7a1a32963.png",
+  "prompt": "Production asset for Abu Al-Abd: Café & Shawarma, a landscape 16:9 Jordanian shawarma counter management game. Match the supplied reference GAME REGION ONLY, never its black phone margins or system UI. Hand-painted 2D cartoon mobile game art, strong clean espresso outlines, charming exaggerated proportions, warm cream, golden meat brown, burgundy, deep olive, muted turquoise tiles, upper-left warm lighting, subtle painted shading with restrained texture. Straight-on counter perspective, slightly visible top surfaces on food and props. Consistent professional indie art, not 3D, not glossy, not photorealistic. No text, no labels, no watermark. REFERENCE IMAGE IS FOR VISUAL STYLE AND IDENTITY ONLY. Create the following SINGLE SEPARATE ASSET, not a game screenshot, not a contact sheet: One falafel sandwich in Arabic bread with green falafel, tahini, tomato and parsley. Genuine transparent alpha background, no colored backdrop, no checkerboard painted into image, no ground plane, no drop shadow outside the asset. Center entire asset with 8 percent transparent padding, no cropping, one object or character only."
+}

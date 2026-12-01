@@ -1,0 +1,9 @@
+{
+  "path": "Assets/UI/Dynamic/fill_green_texture.png",
+  "description": "Game UI fill texture ONLY. A completely full-bleed opaque rectangle of muted olive green, very subtle hand-painted mottled shading, a modest lighter band across upper edge and slightly darker bottom. Flat uniform continuous color surface extending to every edge. No border, no frame, no empty margin, no rounded shape, no objects, no text, no symbols. This is a texture to be clipped programmatically inside a dynamic progress bar. Landscape 3:1.",
+  "transparent": false,
+  "status": "generated",
+  "source": "C:\\Users\\khkh7\\.codex\\generated_images\\01a22c4c-1605-7531-9d9a-d182ea735086\\exec-abc4222d-6c47-415e-bc45-0de19d3a5d38.png",
+  "prompt": "Game UI fill texture ONLY. A completely full-bleed opaque rectangle of muted olive green, very subtle hand-painted mottled shading, a modest lighter band across upper edge and slightly darker bottom. Flat uniform continuous color surface extending to every edge. No border, no frame, no empty margin, no rounded shape, no objects, no text, no symbols. This is a texture to be clipped programmatically inside a dynamic progress bar. Landscape 3:1.",
+  "revision": "dynamic-ui"
+}
